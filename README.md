@@ -1,66 +1,69 @@
-# RGSK Technologies Website
+<div align="center">
 
-The public-facing website for RGSK Technologies Pvt Ltd, a digital solutions business. The site presents the company, its services, and ways for prospective customers to make contact.
+# RGSK Technologies
 
-## Project overview
+**Corporate website & service presentation**
 
-The codebase is a modern single-page web application intended to provide a responsive experience across desktop and mobile devices.
+A responsive company website showcasing digital solutions, business information and customer contact pathways.
 
-## Technology stack
+![React](https://img.shields.io/badge/React-2563EB?style=flat-square)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square)
+![Vite](https://img.shields.io/badge/Vite-475569?style=flat-square)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-0D9488?style=flat-square)
+![Netlify](https://img.shields.io/badge/Netlify-64748B?style=flat-square)
 
-- React and TypeScript
-- Vite
-- Tailwind CSS and reusable UI components
-- React Router and supporting UI libraries
-- Netlify-compatible static build configuration
+[Overview](#overview) · [Quick start](#quick-start) · [Configuration](#configuration) · [Deployment](#deployment)
 
-See `package.json` for the complete dependency list and supported scripts.
+</div>
 
-## Getting started
+---
 
-### Requirements
+## Overview
 
-- A supported Node.js release
-- npm
+- Responsive single-page experience
+- Company and service presentation
+- Contact pathways and reusable UI components
 
-### Install and run
+## Quick start
+
+**Requirements:** Supported Node.js release · npm.
 
 ```bash
 git clone https://github.com/EllowDigital/RGSK-IN.git
 cd RGSK-IN
+git switch dev
 npm ci
 npm run dev
 ```
 
-Open the local URL printed by Vite.
+Open the local development URL printed in the terminal.
 
-### Build and quality checks
+## Developer commands
 
-```bash
-npm run build
-npm run lint
-npm run format
-npm run preview
-```
+| Command           | Purpose              |
+| :---------------- | :------------------- |
+| `npm run lint`    | Lint source          |
+| `npm run build`   | Build for production |
+| `npm run preview` | Preview build        |
 
-The exact available commands are defined in `package.json`. Run a production build before deploying.
+See [package.json](package.json) for all scripts and dependencies. Work on `dev` and open a pull request into `main`.
+
+## Configuration
+
+Treat browser-bundled values as public. Keep private API keys, server credentials, customer data and internal company information out of client code and source control.
 
 ## Deployment
 
-The project includes Netlify configuration. Connect the repository to the intended Netlify site and confirm the build command, output directory, domain, and deployment environment before publishing changes.
+Confirm Netlify build/output, production domain, environment settings, responsive layout, keyboard accessibility, navigation, forms and external links. Preserve verified SEO and domain verification metadata.
 
-## Maintenance
+## Contributing & license
 
-- Keep dependencies and the lockfile in sync.
-- Check responsive behavior and keyboard accessibility for changed UI.
-- Test forms, external links, contact details, and mobile navigation.
-- Keep production credentials out of browser-side variables and source control.
-- Do not overwrite verified SEO metadata, canonical URLs, verification tags, or branding without confirming the impact.
+Keep changes focused and include validation results. Follow [Contributing](CONTRIBUTING.md) and [Security](SECURITY.md); report vulnerabilities privately rather than exposing credentials or personal data.
 
-## Privacy and security
+See [LICENSE](LICENSE). Project-specific code, branding, copy and assets are not granted for open-source reuse unless expressly authorized by the rights holder. Third-party dependencies retain their own licenses.
 
-Treat every browser-bundled value as public. Do not include passwords, private API keys, server credentials, customer records, or internal company data in client-side code. Report a suspected security issue privately to the site maintainer rather than publishing working exploit details.
+---
 
-## License
-
-See [LICENSE](LICENSE). This repository does not grant open-source reuse of company branding, copy, or project-specific code unless the relevant rights holder provides written permission. Third-party packages remain under their own licenses.
+<div align="center">
+<sub>Developed by <a href="https://github.com/EllowDigital">EllowDigital</a> · <a href="https://github.com/EllowDigital/RGSK-IN/issues">Project issues</a></sub>
+</div>
